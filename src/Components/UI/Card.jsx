@@ -30,12 +30,12 @@ const Card = ({ playerData,setcoins,coins,setSelectedPlayer }) => {
 
     return (
         <div>
-            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5'>
+            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-15'>
                 {
                     playerData.map((player,index) => {
                         const selected = isSelected.includes(player.playerName)
                         return (
-                            <div key={index} className="card bg-base-100 flex flex-col shadow-sm container mx-auto my-7">
+                            <div key={index} className="card bg-base-100 flex flex-col shadow-xl border-y-4 container mx-auto my-7">
                                 <figure>
                                     <img className='h-75' src={player.img} alt="player" />
                                 </figure>
