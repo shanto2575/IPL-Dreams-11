@@ -1,0 +1,102 @@
+[
+    {
+        "playerName": "Virat Kohli",
+        "playCountry": "India",
+        "playerType": "Batsman",
+        "rating": 95,
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm medium",
+        "price": 5000,
+        "img": "https://i.ibb.co.com/Xfm7MNKZ/6a637ab1b55193691878e82292833298-removebg-preview.png"
+    },
+    {
+        "playerName": "Rashid Khan",
+        "playCountry": "Afghanistan",
+        "playerType": "All-rounder",
+        "rating": 92,
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm leg-spin",
+        "price": 2000,
+        "img": "https://i.ibb.co.com/xqwXyKSD/65748.webp"
+    },
+    {
+        "playerName": "Steve Smith",
+        "playCountry": "Australia",
+        "playerType": "Batsman",
+        "rating": 90,
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm leg-spin",
+        "price": 2500,
+        "img": "https://i.ibb.co.com/Gwxpfgj/4308.webp"
+    },
+    {
+        "playerName": "Jasprit Bumrah",
+        "playCountry": "India",
+        "playerType": "Bowler",
+        "rating": 93,
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm fast",
+        "price": 3000,
+        "img": "https://i.ibb.co.com/9mHT1b7L/jasprit-bumrah-AA-removebg-preview.png"
+    },
+    {
+        "playerName": "Ben Stokes",
+        "playCountry": "England",
+        "playerType": "All-rounder",
+        "rating": 91,
+        "battingStyle": "Left-hand bat",
+        "bowlingStyle": "Right-arm fast-medium",
+        "price": 120000,
+        "img": "https://i.ibb.co.com/Y45MY3sf/1154.png"
+    },
+    {
+        "playerName": "AB de Villiers",
+        "playCountry": "South Africa",
+        "playerType": "Batsman",
+        "rating": 94,
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm medium",
+        "price": 500,
+        "img": "https://i.ibb.co.com/tM59dm3F/792-camedia.png"
+    },
+    {
+        "playerName": "Trent Boult",
+        "playCountry": "New Zealand",
+        "playerType": "Bowler",
+        "rating": 89,
+        "battingStyle": "Left-hand bat",
+        "bowlingStyle": "Left-arm fast",
+        "price": 200000,
+        "img": "https://i.ibb.co.com/4RfR7n2g/4338.webp"
+    },
+    {
+        "playerName": "Chris Gayle",
+        "playCountry": "West Indies",
+        "playerType": "Batsman",
+        "rating": 88,
+        "battingStyle": "Left-hand bat",
+        "bowlingStyle": "Right-arm off-spin",
+        "price": 2300,
+        "img": "https://i.ibb.co.com/vvhFDtfJ/gayle14.png"
+    },
+    {
+        "playerName": "Kane Williamson",
+        "playCountry": "New Zealand",
+        "playerType": "Batsman",
+        "rating": 92,
+        "battingStyle": "Right-hand bat",
+        "bowlingStyle": "Right-arm off-spin",
+        "price": 1200,
+        "img": "https://i.ibb.co.com/F4dGym99/williamson.webp"
+    },
+    {
+        "playerName": "Shakib Al Hasan",
+        "playCountry": "Bangladesh",
+        "playerType": "All-rounder",
+        "rating": 90,
+        "battingStyle": "Left-hand bat",
+        "bowlingStyle": "Left-arm orthodox",
+        "price": 2500,
+        "img": "https://i.ibb.co.com/LXGmv2BJ/2c31015d1d3df874992d5f90c4d9c1ab-removebg-preview.png"
+    }
+]
